@@ -65,7 +65,7 @@ __Heroku Deploy__
 
 __Concepts__  
 › [Lecture][short] HTTP, HTML  
-› [Lecture][detailed] Route: slides  
+› [Lecture][detailed] Route: (slides 67-70)  
 › [Lecture][detailed] MVC  
 › [Walkthough][] the files created by the scaffold  
 
