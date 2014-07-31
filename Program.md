@@ -1,13 +1,13 @@
-# Program for Workshop: Aug-2
+## Program for Workshop: Aug-2
 
 
-## Initialization
+### Initialization
 
 - Fix any remaining installation problems  
 - Check and verify Ruby and Rails versions  
 
 
-## Scaffold
+### Scaffold
 
 _Sample app_: App for participant registration for a workshop like this.  
 _resource_:   participant with typical properties:  
@@ -36,7 +36,7 @@ __Index page__
 » [Browse] localhost:3000  
 
 
-## Deploy scaffold  
+### Deploy scaffold  
 
 Here we try to get the sample app deployed to heroku  
 
@@ -58,10 +58,10 @@ __Heroku Deploy__
 › [Lecture][short] What happened in the deployment  
 
 
-## Introductions and lunch break  
+### Introductions and lunch break  
 
 
-## Scaffold Details  
+### Scaffold Details  
 
 __Concepts__  
 › [Lecture][short] HTTP, HTML  
@@ -74,7 +74,7 @@ __Another sample scaffold__
 › bin/rake db:migrate   
 » [Browse] localhost:3000/coaches  
 
-## Introduction to ruby  
+### Introduction to ruby  
 
 __ruby basics__  
 
@@ -100,10 +100,10 @@ __ruby gems__
 › ruby-toolbox.com  
 
 
-## Break  
+### Break  
 
 
-## Back to the app  
+### Back to the app  
 
 __Console__
 
@@ -126,16 +126,16 @@ To demonstrate how common it is to use gems instead of coding.
 __Redeploy__  
 
 
-## Break  
+### Break  
 
-## About Testing  
+### About Testing  
 
 › [Lecture][short] Minitest/Rspec  
 › [Walkthrough][] Auto generated test templates  
 › A sample test  
 
 
-## Terms: walkthrough  
+### Terms: walkthrough  
 
 Very small details about some commonly heard terms.   
 To just get people started  
@@ -149,12 +149,13 @@ To just get people started
 › Cloud: Heroku, AWS, Digital Ocean  
 › Server automation: Chef, Puppet, Ansible, Docker  
 
-## About the Ruby Community  
+### About the Ruby Community  
 
 › Local ruby community  
 › Global communities  
 › MINSWAN  
 › Participation of women  
+
 
 
 
