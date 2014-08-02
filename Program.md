@@ -157,7 +157,9 @@ To just get people started
 › Participation of women  
 
 
+---
 
+Slides: http://www.slideshare.net/vysakh0/ruby-on-rails-for-beginners
 
 
 
