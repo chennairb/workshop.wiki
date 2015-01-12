@@ -1,4 +1,6 @@
 
+### Ruby blocks and enumerators
+
 ### Authentication, sessions and cookies
 - Basics of session handling in web apps
 - Rails facilities
