@@ -16,5 +16,8 @@
 - shoulda matchers
 
 ### Asset-pipeline and working with javascript
+- minification and revisioning of assets
+- working with sprites
 
 ### Deployment
+- capistrano
