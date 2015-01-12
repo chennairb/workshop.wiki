@@ -1,20 +1,20 @@
 
-## Authentication, sessions and cookies
+### Authentication, sessions and cookies
 - Basics of session handling in web apps
 - Rails facilities
 - Devise
 
-## ActiveRecord Associations
+### ActiveRecord Associations
 
-## Form builder and params handling
+### Form builder and params handling
 - form_for
 - how params get parsed in controllers (how lists or hashes are constructed out of params)
 
-## Testing
+### Testing
 - basics
 - customizing scaffold generators
 - shoulda matchers
 
-## Asset-pipeline and working with javascript
+### Asset-pipeline and working with javascript
 
-## Deployment
+### Deployment
