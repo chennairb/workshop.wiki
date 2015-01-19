@@ -1,3 +1,11 @@
+**Final four:**
+
+- ActiveRecord - querying and associations
+- Forms and params handling
+- Testing
+- Asset-pipeline and working with Javascript
+
+---
 
 ### Ruby blocks and enumerators
 
