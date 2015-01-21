@@ -1,9 +1,9 @@
 **Final four:**
 
-- Ruby blocks and enumerators (@rdsubhas)
+- Ruby blocks and enumerators ( [subhash](//github.com/rdsubhas) )
 - ActiveRecord - querying and associations
 - Forms and params handling
-- Testing (@vraravam)
+- Testing ( [vijay](//github.com/vraravam) )
 - Asset-pipeline and working with Javascript
 
 ---
