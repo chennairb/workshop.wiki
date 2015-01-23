@@ -1,3 +1,14 @@
+**Final Agenda**
+
+Hands on sessions on: 
+
+1. Ruby Blocks and Enumerators by  [subhash](//github.com/rdsubhas)
+2. ActiveRecord - Querying and Associations by [steve](//github.com/steverob)
+3. Rails forms and params by [abhishek](//github.com/zerothabhishek)
+4. Testing in Rails by [vijay](//github.com/vraravam)
+
+----
+
 **Final four:**
 
 - Ruby blocks and enumerators ( [subhash](//github.com/rdsubhas) )
@@ -7,6 +18,7 @@
 - Asset-pipeline and working with Javascript
 
 ---
+**All Topics considered**:
 
 ### Ruby blocks and enumerators
 
