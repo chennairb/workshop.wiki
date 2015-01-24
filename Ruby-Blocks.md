@@ -1,4 +1,4 @@
-### Exercise:
+## Exercise:
 
 ```ruby
 a1 = [1,2,3,4]
@@ -10,7 +10,9 @@ puts a2
 # Why? How?
 ```
 
-### Workshop Code Examples:
+## Workshop Code Examples:
+
+### Time measurement
 
 ```ruby
 def measure
@@ -21,14 +23,21 @@ def measure
   t2 = Time.new
   puts t2-t1
 end
-# measure do |x|
-#   puts "this block got #{x}"
-# end
-# [5,6,7,8].each do |i|
-#   puts "got #{i}"
-# end
+measure do |x|
+  puts "this block got #{x}"
+end
 
-# workshop.chennai-ruby.org
+### Ruby Array `each` also uses blocks
+
+```ruby
+[5,6,7,8].each do |i|
+  puts "got #{i}"
+end
+```
+
+### Transaction commit, rollback upon error
+
+```ruby
 def with_transaction
   begin
     puts "begin transaction"
@@ -50,8 +59,11 @@ with_transaction do
   puts "calculate something again"
   puts "execute query 4"
 end
+```
 
+### Custom DSL for Writing Excel
 
+```
 # excel_dsl.rb
 require 'writeexcel'
 def workbook(filename, person)
