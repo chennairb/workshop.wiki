@@ -1,3 +1,15 @@
+### Exercise:
+
+```ruby
+a1 = [1,2,3,4]
+a2 = a1.map do |item|
+        return item+1
+     end
+
+puts a2
+# Why? How?
+```
+
 ```ruby
 def measure
   t1 = Time.new
