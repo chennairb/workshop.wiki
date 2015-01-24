@@ -8,3 +8,6 @@ bundle install
 bin/rake db:create  
 bin/rake db:schema:load  
 bin/rails s  
+
+
+http://workshop.chennai-ruby.org/boring/  
