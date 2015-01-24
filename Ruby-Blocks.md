@@ -37,3 +37,50 @@ with_transaction do
   puts "execute query 4"
 end
 ```
+
+
+```
+# excel_dsl.rb
+require 'writeexcel'
+def workbook(filename)
+  @workbook = WriteExcel.new(filename)
+  yield
+  @workbook.close
+end
+def worksheet(sheet_name)
+  @worksheet = @workbook.add_worksheet(sheet_name)
+  @row = 0
+  yield
+end
+def row(label, value)
+  @worksheet.write @row, 0, label
+  @worksheet.write @row, 1, value
+  @row = @row + 1
+end
+
+
+
+# excel_new.rb
+require './excel_dsl'
+
+person = {
+  "first_name" => "Subhas",
+  "last_name" => "D",
+  "company" => "TW",
+  "date_of_birth" => "...",
+  "experience" => "0",
+  "languages" => "ruby"
+}
+
+workbook('ruby.xls') do
+  worksheet('Personal Details') do
+    row "Name", person["first_name"] + ',' + person['last_name']
+  end
+  worksheet('Company Details') do
+    row "Company", person["company"]
+  end
+  worksheet('Skills') do
+    row 'Languages', person["languages"]
+  end
+end
+```
