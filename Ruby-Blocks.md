@@ -10,7 +10,7 @@ puts a2
 # Why? How?
 ```
 
-### Code Examples:
+### Workshop Code Examples:
 
 ```ruby
 def measure
