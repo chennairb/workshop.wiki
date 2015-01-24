@@ -10,6 +10,8 @@ puts a2
 # Why? How?
 ```
 
+### Code Examples:
+
 ```ruby
 def measure
   t1 = Time.new
