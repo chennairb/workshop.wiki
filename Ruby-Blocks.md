@@ -63,7 +63,7 @@ end
 
 ### Custom DSL for Writing Excel
 
-```
+```ruby
 # excel_dsl.rb
 require 'writeexcel'
 def workbook(filename, person)
