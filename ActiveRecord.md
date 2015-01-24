@@ -1,6 +1,11 @@
 ## ActiveRecord
 
 Let's create a MovieDB app to learn AR :)
+### Setup a new Rails app
+
+`rails new moviedb`
+
+`rails server`
 
 ### The Tables
 ![datamodel](http://i.imgur.com/ndUmkY9.png)
