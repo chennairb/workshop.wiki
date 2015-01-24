@@ -6,6 +6,7 @@ Hands on sessions on:
 2. ActiveRecord - Querying and Associations by [steve](//github.com/steverob)
 3. Rails forms and params by [abhishek](//github.com/zerothabhishek)  
    [sample app](https://https://github.com/zerothabhishek/chennai-rb-workshop-blog)
+   [sample app wiki](https://github.com/zerothabhishek/chennai-rb-workshop-blog/wiki)
 4. Testing in Rails by [vijay](//github.com/vraravam)
 
 ----
