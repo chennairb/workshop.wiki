@@ -63,8 +63,8 @@ end
 
 ### Custom DSL for Writing Excel
 
+#### `excel_dsl.rb`
 ```ruby
-# excel_dsl.rb
 require 'writeexcel'
 def workbook(filename, person)
   @workbook = WriteExcel.new(filename)
@@ -88,9 +88,10 @@ def row(label, column_name=nil)
   @worksheet.write @row, 1, value
   @row = @row + 1
 end
+```
 
-
-# excel_new.rb
+#### `excel_new.rb`
+```ruby
 require './excel_dsl'
 
 person = {
