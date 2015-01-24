@@ -14,10 +14,11 @@ end
 #   puts "got #{i}"
 # end
 
+# workshop.chennai-ruby.org
 def with_transaction
   begin
     puts "begin transaction"
-    yield # run whatever code
+    yield
     puts "commit transaction"
   rescue
     puts "rollback transaction"
@@ -26,7 +27,7 @@ end
 
 with_transaction do
   puts "execute query 1"
-  put "calculate something"
+  put "calculate something" # purposeful error
   puts "execute query 2"
 end
 
