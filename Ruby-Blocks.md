@@ -40,8 +40,9 @@ end
 
 # excel_dsl.rb
 require 'writeexcel'
-def workbook(filename)
+def workbook(filename, person)
   @workbook = WriteExcel.new(filename)
+  @person = person
   yield
   @workbook.close
 end
@@ -50,12 +51,17 @@ def worksheet(sheet_name)
   @row = 0
   yield
 end
-def row(label, value)
+def row(label, column_name=nil)
+  if column_name
+    value = @person[column_name]
+  else
+    value = yield
+  end
+
   @worksheet.write @row, 0, label
   @worksheet.write @row, 1, value
   @row = @row + 1
 end
-
 
 
 # excel_new.rb
@@ -70,15 +76,17 @@ person = {
   "languages" => "ruby"
 }
 
-workbook('ruby.xls') do
+workbook('ruby.xls', person) do
   worksheet('Personal Details') do
-    row "Name", person["first_name"] + ',' + person['last_name']
+    row "Name" do
+      @person['first_name'] + ',' + @person['last_name']
+    end
   end
   worksheet('Company Details') do
-    row "Company", person["company"]
+    row "Company", "company"
   end
   worksheet('Skills') do
-    row 'Languages', person["languages"]
+    row 'Languages', "languages"
   end
 end
 ```
