@@ -1,4 +1,4 @@
-```
+```ruby
 def measure
   t1 = Time.new
   yield 1
@@ -36,10 +36,8 @@ with_transaction do
   puts "calculate something again"
   puts "execute query 4"
 end
-```
 
 
-```
 # excel_dsl.rb
 require 'writeexcel'
 def workbook(filename)
