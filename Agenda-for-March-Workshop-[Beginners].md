@@ -38,7 +38,7 @@ __Ruby gems__  - 15 mins - 11:55 - 12:10
 Food Court.
 
 
-### Scaffolding
+### Scaffolding - 15 mins (1:15 - 1:35)
 
 _Sample app_: App to record and maintain Cricket Tournament results.
 _resource_:   team with typical properties:  
@@ -47,32 +47,54 @@ _resource_:   team with typical properties:
 
 __The scaffold resource: Team__  
 
-› rails g scaffold team name:string governing_body:string test_status:boolean › rake db:create  
+› rails g scaffold team name:string governing_body:string test_status:boolean 
+› rake db:create  
 › rake db:migrate  
 » [Browse] localhost:3000/teams  
 › Walkthrough files created
 
-### Tournaments  
+### Tournaments  20 mins (1:15 - 1:45)
 
 › `rails g model tournament name:string country:string start_date:date end_date:date`  
 › `rake db:migrate`
 › `rails console` - create tournament in console and basic querying
-› Scaffold Controllers & Views - `rails g scaffold tournament --skip`
+› Scaffold Controllers & Views - 
+`rails g scaffold tournament  name:string country:string start_date:date end_date:date` (use override all option)
 › [Browse] localhost:3000/tournaments
 › explain REST & Routing
 
-### Matches
+### Matches  1 hour (1:45 - 2:45)
 
 › A note on foreign keys.
 › Create Match model - `rails g model match match_date:date tournament_id:integer team_1:integer team_2:integer team_1_runs:integer team_2_runs:integer` 
 › Views for match - `rails g controller matches new create show edit update`
 › nest matches route in tournaments
+› Setup associations
+   ```ruby
+    Tournament
+      has_many :matches
+
+    Match
+      belongs_to :tournament
+      belongs_to :team_1, class: Team, foreign_key: :team_1_id
+      belongs_to :team_2, class: Team, foreign_key: :team_2_id
+
+    Team
+      has_many :matches_as_team_1, class: Match, foreign_key: :team_1_id
+      has_many :matches_as_team_2, class: Match, foreign_key: :team_2_id
+
+      def matches
+        matches_as_team_1.merge matches_as_team_2
+      end
+  ```
+
+team
 › List matches in tournaments#show
 › Manually implement views and actions for MatchesController
 
 › Create index page with links to /tournaments and /teams and set root route to it.
 
-### Deploy to Heroku
+### Deploy to Heroku 45 mins - 2:45 - 3:30
 
 Here we try to get app deployed to heroku  
 
@@ -93,13 +115,13 @@ __Heroku Deploy__
 ›  
 › [Lecture][short] What happened in the deployment  
 
-### ActiveRecord Querying
+### ActiveRecord Querying - 30 mins - 3:30 - 4:00
 
 › Doing stuff with AR - TBD
 
 
 
-### Terms: walkthrough  
+### Terms: walkthrough  30 mins - 4:00 - 4:30
 
 Very small details about some commonly heard terms.   
 To just get people started  
@@ -113,12 +135,14 @@ To just get people started
 › Cloud: Heroku, AWS, Digital Ocean  
 › Server automation: Chef, Puppet, Ansible, Docker  
 
-### About the Ruby Community  
+### About the Ruby Community  15 mins - 4:30 - 4:45
 
 › Local ruby community  
 › Global communities  
 › MINSWAN  
 › Participation of women  
+
+
 
 
 
