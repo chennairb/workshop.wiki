@@ -144,17 +144,19 @@ __Heroku Deploy__
 
 ### ActiveRecord Querying - 30 mins - 3:30 - 4:00
 
-› AR vs Raw SQL
+› AR vs Raw SQL - SQL generation & Data to Model mapping.
 
-› Finders
+› Finders & Creators
 
 › Where, Group, Order, Having, Limit
 
 › Joins 
 
-› Chaining 
+› Chaining & Lazy loading
 
 › AR Relation & its methods
+
+› 
 
 ### Terms: walkthrough  30 mins - 4:00 - 4:30
 
