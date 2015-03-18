@@ -144,7 +144,11 @@ __Heroku Deploy__
 
 ### ActiveRecord Querying - 30 mins - 3:30 - 4:00
 
-› Doing stuff with AR - TBD
+› AR vs Raw SQL
+› Finders
+› Where, Group, Order, Having, Limit
+› Joins 
+› Chaining 
 
 ### Terms: walkthrough  30 mins - 4:00 - 4:30
 
