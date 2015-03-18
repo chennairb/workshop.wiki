@@ -156,7 +156,6 @@ __Heroku Deploy__
 
 › AR Relation & its methods
 
-› 
 
 ### Terms: walkthrough  30 mins - 4:00 - 4:30
 
@@ -178,11 +177,3 @@ To just get people started
 › Global communities  
 › MINSWAN  
 › Participation of women  
-
-
-
-
-
-
-
-
