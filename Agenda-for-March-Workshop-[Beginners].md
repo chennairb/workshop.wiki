@@ -148,6 +148,8 @@ __Heroku Deploy__
 
 › Finders & Creators
 
+› Pluck
+
 › Where, Group, Order, Having, Limit
 
 › Joins 
