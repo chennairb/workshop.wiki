@@ -10,12 +10,15 @@
   - Test environment
   - Setup and tear-down
   - Test runners
+  - Minitest and RSpec
+  - Politics and controversy
 
-## RSpec
+## RSpec introduction
 
+  - `describe`, `it` and `expect`
   - Simple example
 
-## Testing Rails
+## Testing in Rails
 
   - Testing models
   - Using Fixtures and Factories
@@ -29,3 +32,4 @@
   - BDD
 
 ## Best Practices
+
