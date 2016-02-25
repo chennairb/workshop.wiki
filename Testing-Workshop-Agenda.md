@@ -5,6 +5,7 @@
   - Why test ?
   - Who writes tests ?
   - When to start testing ?
+  - What are the different kinds of testing available ?
   - Non/Semi automated tests (manual, record-playback)
   - TDD
   - Test environment
@@ -17,6 +18,7 @@
 
   - `describe`, `it` and `expect`
   - Simple example
+  - Using productivity boosters - shoulda matchers
 
 ## Testing in Rails
 
@@ -27,9 +29,9 @@
 
 ## UI testing and BDD
 
+  - BDD
   - Capybara
   - Cucumber
-  - BDD
 
 ## Best Practices
 
