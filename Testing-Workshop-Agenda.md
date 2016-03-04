@@ -1,5 +1,11 @@
 # Testing in Rails
 
+## Pre-requisites for attending the workshop
+  - A text editor that you are comfortable with
+  - Ruby 2.3.0
+  - Rails (4.2.x)
+  - gem: bundler
+
 ## Fundamentals (talk)
 
   - Why test ?
